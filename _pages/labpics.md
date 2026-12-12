@@ -6,6 +6,17 @@ description: Photos from life in the CAMP Lab.
 nav: false
 ---
 
+### Lab dinner (December 2026)
+
+<div class="row justify-content-sm-center">
+  <div class="col-sm-6 mt-3 mt-md-0">
+    {% include figure.liquid loading="eager" path="assets/img/camplab_pics/20261211_LabDinner.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+</div>
+<div class="caption">
+  End of Semester Dinner at Pop's BBQ with the CAMP Lab.
+</div>
+
 ### Pumpkin carving with the Bolkan Lab (October 2026)
 
 <div class="row">
