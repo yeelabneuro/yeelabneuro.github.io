@@ -27,7 +27,7 @@ latest_posts:
   limit: 3
 ---
 
-###  questions we ask
+### questions we ask
 
 <div class="hero-questions">
   &#8220;<span id="typewriter"></span><span class="cursor"></span>&#8221;

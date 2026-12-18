@@ -92,7 +92,9 @@
         font-size: 0.95rem;
         color: #2d3748;
         background: #f7fafc;
-        transition: border-color 0.2s, box-shadow 0.2s;
+        transition:
+          border-color 0.2s,
+          box-shadow 0.2s;
         outline: none;
       }
       input:focus,
@@ -113,7 +115,9 @@
         text-align: center;
         background: #ebf8ff;
         cursor: pointer;
-        transition: background 0.2s, border-color 0.2s;
+        transition:
+          background 0.2s,
+          border-color 0.2s;
         position: relative;
       }
       .file-upload-wrapper:hover {
@@ -205,7 +209,9 @@
         border-radius: 8px;
         cursor: pointer;
         letter-spacing: 0.03em;
-        transition: opacity 0.2s, transform 0.1s;
+        transition:
+          opacity 0.2s,
+          transform 0.1s;
       }
       .submit-btn:hover {
         opacity: 0.92;
@@ -277,7 +283,13 @@
       <header>
         <h1>Undergraduate Research Assistant Application</h1>
         <p>
-          Thank you for your interest in joining our lab as an undergraduate research assistant! We are looking for undergraduates from all majors (e.g., Psychology, Neuroscience, Computer Science, Engineering) who are curious and excited about computational methods for investigating mental health. In this role, you will contribute to ongoing research projects through hands-on involvement in data collection, programming, and statistical and modeling analysis. We require good academic standing and expect a commitment of approximately 10–12 hours per week. This is an excellent opportunity to gain real research experience, develop technical and analytical skills, and work closely with graduate students and faculty in a collaborative lab environment. We review applications on a rolling basis and will be in touch if your background is a strong fit. To learn more about our work, visit
+          Thank you for your interest in joining our lab as an undergraduate research assistant! We are looking for undergraduates from all majors
+          (e.g., Psychology, Neuroscience, Computer Science, Engineering) who are curious and excited about computational methods for investigating
+          mental health. In this role, you will contribute to ongoing research projects through hands-on involvement in data collection, programming,
+          and statistical and modeling analysis. We require good academic standing and expect a commitment of approximately 10–12 hours per week. This
+          is an excellent opportunity to gain real research experience, develop technical and analytical skills, and work closely with graduate
+          students and faculty in a collaborative lab environment. We review applications on a rolling basis and will be in touch if your background
+          is a strong fit. To learn more about our work, visit
           <a href="https://yeelabneuro.com" target="_blank" style="color: white; text-decoration: underline">yeelabneuro.com</a>.
         </p>
       </header>
@@ -356,7 +368,12 @@
 
           <div class="form-group" style="margin-bottom: 20px">
             <label for="relevantCourses">Relevant Coursework</label>
-            <input type="text" id="relevantCourses" name="relevantCourses" placeholder="e.g., Intro to Neuroscience, Research Methods, Statistics, Cell Biology" />
+            <input
+              type="text"
+              id="relevantCourses"
+              name="relevantCourses"
+              placeholder="e.g., Intro to Neuroscience, Research Methods, Statistics, Cell Biology"
+            />
             <div class="hint">List courses that are relevant to research in our lab.</div>
           </div>
 
@@ -376,7 +393,10 @@
                 >
               </div>
             </div>
-            <div class="hint" style="margin-top: 6px">Please upload both your CV / resume and unofficial transcript. Opens in a new tab. Please complete the upload before submitting this form.</div>
+            <div class="hint" style="margin-top: 6px">
+              Please upload both your CV / resume and unofficial transcript. Opens in a new tab. Please complete the upload before submitting this
+              form.
+            </div>
           </div>
 
           <!-- Availability & Commitment -->
@@ -462,19 +482,15 @@
 
           <div class="form-group" style="margin-bottom: 20px">
             <label for="skills">Relevant technical skills or software</label>
-            <input
-              type="text"
-              id="skills"
-              name="skills"
-              placeholder="e.g., MATLAB, Python, R, SPSS, pipetting, PCR, microscopy..."
-            />
+            <input type="text" id="skills" name="skills" placeholder="e.g., MATLAB, Python, R, SPSS, pipetting, PCR, microscopy..." />
             <div class="hint">Include both wet-lab and computational skills if applicable.</div>
           </div>
 
           <!-- References -->
           <div class="section-title">Reference</div>
           <p style="font-size: 0.9rem; color: #4a5568; margin-bottom: 20px">
-            Please provide contact information for <strong>one</strong> academic or professional reference (e.g., a professor, advisor, or supervisor).
+            Please provide contact information for <strong>one</strong> academic or professional reference (e.g., a professor, advisor, or
+            supervisor).
           </p>
 
           <div class="reference-block">
