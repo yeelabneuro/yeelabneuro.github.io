@@ -3,8 +3,7 @@ layout: page
 permalink: /repositories/
 title: repositories
 description: github repos for all CAMP lab members and research projects
-nav: true
-nav_order: 5
+nav: false
 ---
 
 {% if site.data.repositories.github_users %}
