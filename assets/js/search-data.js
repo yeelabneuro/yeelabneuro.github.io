@@ -58,14 +58,21 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/faq/";
           },
-        },{id: "nav-repositories",
-          title: "repositories",
-          description: "github repos for all CAMP lab members and research projects",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/repositories/";
-          },
-        },{id: "nav-teaching",
+        },{id: "dropdown-repositories",
+              title: "repositories",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/repositories/";
+              },
+            },{id: "dropdown-reading-list",
+              title: "reading list",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/reading/";
+              },
+            },{id: "nav-teaching",
           title: "teaching",
           description: "Course materials, schedules, and resources for classes taught.",
           section: "Navigation",
